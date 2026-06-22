@@ -1,0 +1,27 @@
+{
+  "brokerMqtt": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "protocol": "mqtt",
+    "username": "buinguyenhieunhan21101999",
+    "password": "buinguyenhieunhan21101999"
+  },
+  "mongoDBUrl": {
+    "host": "127.0.0.1",
+    "port": 27019,
+    "protocol": "mongodb",
+    "username": "buinguyenhieunhan21101999",
+    "password": "buinguyenhieunhan21101999",
+    "database": "SMC_Vietnam_Database"
+  },
+  "client": {
+    "protocol": "http",
+    "host": "127.0.0.1",
+    "port": 3000
+  },
+  "server": {
+    "protocol": "http",
+    "host": "127.0.0.1",
+    "port": 4000
+  }
+}

@@ -1,0 +1,19 @@
+# Next.js
+.next/
+smc-vietnam/
+
+# Node.js
+node_modules/
+
+# Build
+build/
+dist/
+
+# Executable
+*.exe
+
+# Zip
+*.zip
+
+# Logs
+*.log

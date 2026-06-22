@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  node_server:
+    build:
+      context: . # Thư mục hiện tại, nơi chứa Dockerfile
+      dockerfile: Dockerfile # Tên Dockerfile (đổi nếu bạn đặt tên khác)
+    container_name: node_server_container
+    ports:
+      - '4000:4000' # Mở cổng 4000 ra ngoài
+    restart: unless-stopped # Tự restart nếu container bị crash

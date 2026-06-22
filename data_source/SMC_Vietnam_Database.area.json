@@ -1,0 +1,248 @@
+[{
+  "_id": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "kindId": null,
+  "title": {
+    "en": "Factory 1",
+    "vi": "Factory 1",
+    "ja": "Factory 1",
+    "ko": "Factory 1"
+  },
+  "subName": {
+    "en": "Factory 1",
+    "vi": "Factory 1",
+    "ja": "Factory 1",
+    "ko": "Factory 1"
+  },
+  "describe": {
+    "en": "Factory 1",
+    "vi": "Factory 1",
+    "ja": "Factory 1",
+    "ko": "Factory 1"
+  },
+  "icon": 0,
+  "index": 0,
+  "level": 0,
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "createdAt": {
+    "$date": "2025-10-06T04:54:35.317Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T04:54:35.317Z"
+  },
+  "children": [
+    {
+      "$oid": "690c4568c97ca531ac3ef220"
+    }
+  ],
+  "devices": [
+    {
+      "$oid": "68e376b9b2c3d21a8e2bf780"
+    },
+    {
+      "$oid": "68e37b9cb2c3d21a8e2bf788"
+    },
+    {
+      "$oid": "68e37d7f6078298f0ae99035"
+    },
+    {
+      "$oid": "68e380d96078298f0ae99037"
+    },
+    {
+      "$oid": "68e38cb1aff6193452f3b76a"
+    },
+    {
+      "$oid": "68e3953caff6193452f3b778"
+    },
+    {
+      "$oid": "68e395e8aff6193452f3b77a"
+    },
+    {
+      "$oid": "68e3968aaff6193452f3b782"
+    },
+    {
+      "$oid": "68e4c912c56465951a8f567a"
+    },
+    {
+      "$oid": "68e4d48dc56465951a8f567c"
+    },
+    {
+      "$oid": "68e4d5ddc56465951a8f5684"
+    },
+    {
+      "$oid": "68e4d9f4c56465951a8f5688"
+    },
+    {
+      "$oid": "68e5e5fdf0d3013c0468dbe4"
+    },
+    {
+      "$oid": "68e6088f1bb1342aa5e14374"
+    },
+    {
+      "$oid": "68e610ba2841039e4fb60836"
+    },
+    {
+      "$oid": "68f06751ee10fb1556e4f952"
+    },
+    {
+      "$oid": "68f077bbee10fb1556e4f97e"
+    },
+    {
+      "$oid": "68fb31dc7a62181630094b80"
+    },
+    {
+      "$oid": "6902ef28a97a6d801a2b7ea4"
+    }
+  ],
+  "viewId": {
+    "$oid": "6902ee67a97a6d801a2b7e91"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e34babb2c3d21a8e2bf755"
+  },
+  "kindId": null,
+  "title": {
+    "en": "Factory 2",
+    "vi": "Factory 2",
+    "ja": "Factory 2",
+    "ko": "Factory 2"
+  },
+  "subName": {
+    "en": "Factory 2",
+    "vi": "Factory 2",
+    "ja": "Factory 2",
+    "ko": "Factory 2"
+  },
+  "describe": {
+    "en": "Factory 2",
+    "vi": "Factory 2",
+    "ja": "Factory 2",
+    "ko": "Factory 2"
+  },
+  "icon": 0,
+  "index": 1,
+  "level": 0,
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "createdAt": {
+    "$date": "2025-10-06T04:55:07.397Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T04:55:07.397Z"
+  },
+  "devices": [
+    {
+      "$oid": "68f70617ac29bda943426da1"
+    }
+  ],
+  "viewId": {
+    "$oid": "69169f33517f7f8182239470"
+  }
+},
+{
+  "_id": {
+    "$oid": "690c4568c97ca531ac3ef220"
+  },
+  "kindId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "title": {
+    "en": "Workshop 1",
+    "vi": "Workshop 1",
+    "ja": "Workshop 1",
+    "ko": "Workshop 1"
+  },
+  "subName": {
+    "en": "Workshop 1",
+    "vi": "Workshop 1",
+    "ja": "Workshop 1",
+    "ko": "Workshop 1"
+  },
+  "describe": {
+    "en": "Workshop 1",
+    "vi": "Workshop 1",
+    "ja": "Workshop 1",
+    "ko": "Workshop 1"
+  },
+  "icon": 0,
+  "index": 0,
+  "level": 1,
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T06:51:20.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T06:51:20.828Z"
+  },
+  "children": [
+    {
+      "$oid": "690c4588c97ca531ac3ef225"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "690c4588c97ca531ac3ef225"
+  },
+  "kindId": {
+    "$oid": "690c4568c97ca531ac3ef220"
+  },
+  "title": {
+    "en": "Area 1",
+    "vi": "Area 1",
+    "ja": "Area 1",
+    "ko": "Area 1"
+  },
+  "subName": {
+    "en": "Area 1",
+    "vi": "Area 1",
+    "ja": "Area 1",
+    "ko": "Area 1"
+  },
+  "describe": {
+    "en": "Area 1",
+    "vi": "Area 1",
+    "ja": "Area 1",
+    "ko": "Area 1"
+  },
+  "icon": 0,
+  "index": 0,
+  "level": 2,
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "createdAt": {
+    "$date": "2025-11-06T06:51:52.963Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T06:51:52.963Z"
+  },
+  "devices": [
+    {
+      "$oid": "68fb31dc7a62181630094b80"
+    }
+  ],
+  "viewId": {
+    "$oid": "6902ee67a97a6d801a2b7e91"
+  }
+}]

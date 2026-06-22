@@ -1,0 +1,31 @@
+[{
+  "_id": {
+    "$oid": "68e33660b2c3d21a8e2bf752"
+  },
+  "name": "root",
+  "description": "none",
+  "type": "root",
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "read": true,
+  "write": true,
+  "delete": true,
+  "add": true,
+  "edit": true,
+  "createdAt": {
+    "$date": "2025-10-06T03:24:16.292Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T03:24:16.292Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  }
+}]

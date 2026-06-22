@@ -1,0 +1,623 @@
+[{
+  "_id": {
+    "$oid": "6902ee67a97a6d801a2b7e91"
+  },
+  "lineChart": {
+    "title": {
+      "text": "Pressure and instantaneous flow chart",
+      "top": -2
+    },
+    "tooltip": {
+      "trigger": "axis",
+      "borderWidth": 1,
+      "axisPointer": {
+        "type": "cross"
+      }
+    },
+    "legend": {
+      "selected": {
+        "Flow": true
+      },
+      "top": 25
+    },
+    "toolbox": {
+      "show": true,
+      "feature": {
+        "saveAsImage": {}
+      }
+    },
+    "dataZoom": {
+      "show": false,
+      "start": 0,
+      "end": 100
+    },
+    "xAxis": [
+      {
+        "type": "category",
+        "boundaryGap": true,
+        "data": [],
+        "tagId": "",
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "yAxis": [
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Pressure (MPa)",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        },
+        "min": 0
+      },
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": 1,
+        "name": "Flow (m3/h)",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        },
+        "min": 0
+      }
+    ],
+    "backgroundColor": "transparent",
+    "animation": true,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "series": [
+      {
+        "name": "AMS-SIF401 (Mpa)",
+        "type": "line",
+        "data": [],
+        "tagId": "ns=3;i=16844544",
+        "smooth": true,
+        "symbol": "none"
+      },
+      {
+        "name": "AMS-SIF413 (Mpa)",
+        "type": "line",
+        "data": [],
+        "tagId": "ns=3;i=16848640",
+        "smooth": true,
+        "symbol": "none"
+      },
+      {
+        "name": "AMS-SIF401 (m³/h)",
+        "type": "bar",
+        "data": [],
+        "tagId": "ns=3;i=16844032",
+        "yAxisIndex": 1,
+        "borderWidth": 1,
+        "itemStyle": {
+          "borderColor": "#01579b",
+          "borderWidth": 1,
+          "borderRadius": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "shadowColor": "rgba(0,0,0,0.1)"
+        }
+      }
+    ]
+  },
+  "adminId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "pieChart": {
+    "title": {
+      "text": "Air consumption of station / Total air consumption (m³)",
+      "top": -5
+    },
+    "legend": {
+      "bottom": 10
+    },
+    "backgroundColor": "transparent",
+    "toolbox": {
+      "show": true,
+      "feature": {
+        "mark": {
+          "show": true
+        },
+        "dataView": {
+          "show": true,
+          "readOnly": false
+        },
+        "restore": {
+          "show": true
+        },
+        "saveAsImage": {
+          "show": true
+        }
+      }
+    },
+    "series": [
+      {
+        "name": "Air consumption (m³)",
+        "type": "pie",
+        "center": [
+          "50%",
+          "48%"
+        ],
+        "radius": [
+          30,
+          120
+        ],
+        "roseType": "area",
+        "itemStyle": {
+          "borderRadius": 8
+        },
+        "labelLine": {
+          "length": 30
+        },
+        "label": {
+          "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%} ",
+          "backgroundColor": "#F6F8FC",
+          "borderColor": "#8C8D8E",
+          "borderWidth": 1,
+          "borderRadius": 4,
+          "rich": {
+            "a": {
+              "color": "#6E7079",
+              "lineHeight": 22,
+              "align": "center"
+            },
+            "hr": {
+              "borderColor": "#8C8D8E",
+              "width": "100%",
+              "borderWidth": 1,
+              "height": 0
+            },
+            "b": {
+              "color": "#4C5058",
+              "fontSize": 14,
+              "fontWeight": "bold",
+              "lineHeight": 33
+            },
+            "per": {
+              "color": "#fff",
+              "backgroundColor": "#4C5058",
+              "padding": [
+                3,
+                4
+              ],
+              "borderRadius": 4
+            }
+          }
+        },
+        "data": [
+          {
+            "name": "AMS-SIF401",
+            "value": 10,
+            "tagId": "ns=3;i=16843776"
+          },
+          {
+            "name": "AMS-SIF413",
+            "value": 20,
+            "tagId": "ns=3;i=16848384"
+          },
+          {
+            "name": "AMS-SIF405",
+            "value": 30,
+            "tagId": "ns=3;i=16843776"
+          },
+          {
+            "name": "AMS-SIF402",
+            "value": 100,
+            "tagId": "ns=3;i=16848384"
+          },
+          {
+            "name": "AMS-SIF407",
+            "value": 30,
+            "tagId": "ns=3;i=16843776"
+          },
+          {
+            "name": "AMS-SIF411",
+            "value": 100,
+            "tagId": "ns=3;i=16848384"
+          }
+        ]
+      }
+    ]
+  },
+  "firstUi": [
+    {
+      "nodeId": "1"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69169f33517f7f8182239470"
+  },
+  "adminId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "view": {
+    "header": "",
+    "deviceId": [
+      {
+        "$oid": "68fb31dc7a62181630094b80"
+      }
+    ],
+    "left": [
+      {
+        "$oid": "691d9422d8b00e04a7830519"
+      }
+    ],
+    "right": [
+      {
+        "type": "chart",
+        "option": {
+          "title": {
+            "text": "Pressure and instantaneous flow chart",
+            "top": -2
+          },
+          "tooltip": {
+            "trigger": "axis",
+            "borderWidth": 1,
+            "axisPointer": {
+              "type": "cross"
+            }
+          },
+          "legend": {
+            "type": "scroll",
+            "bottom": 28,
+            "selected": {
+              "Flow": true
+            }
+          },
+          "toolbox": {
+            "show": true,
+            "feature": {
+              "saveAsImage": {}
+            }
+          },
+          "dataZoom": {
+            "show": false,
+            "start": 0,
+            "end": 100
+          },
+          "xAxis": [
+            {
+              "type": "category",
+              "boundaryGap": true,
+              "data": [],
+              "tagId": "",
+              "splitLine": {
+                "show": true
+              }
+            }
+          ],
+          "yAxis": [
+            {
+              "tagId": "",
+              "type": "value",
+              "scale": true,
+              "name": "Pressure (MPa)",
+              "boundaryGap": [
+                0.2,
+                0.2
+              ],
+              "splitLine": {
+                "show": true
+              },
+              "min": 0
+            },
+            {
+              "tagId": "",
+              "type": "value",
+              "scale": 1,
+              "name": "Flow (m3/h)",
+              "boundaryGap": [
+                0.2,
+                0.2
+              ],
+              "splitLine": {
+                "show": true
+              },
+              "min": 0
+            }
+          ],
+          "backgroundColor": "transparent",
+          "animation": true,
+          "animationDuration": 1000,
+          "animationEasing": "cubicOut",
+          "series": [
+            {
+              "name": "AMS-SIF401 (Mpa)",
+              "type": "line",
+              "data": [],
+              "tagId": "ns=3;i=16844544",
+              "smooth": true,
+              "symbol": "none",
+              "deviceId": {
+                "$oid": "68fb31dc7a62181630094b80"
+              }
+            },
+            {
+              "name": "AMS-SIF413 (Mpa)",
+              "type": "line",
+              "data": [],
+              "tagId": "ns=3;i=16848640",
+              "smooth": true,
+              "symbol": "none",
+              "deviceId": {
+                "$oid": "68fb31dc7a62181630094b80"
+              }
+            },
+            {
+              "name": "AMS-SIF401 (m³/h)",
+              "type": "bar",
+              "data": [],
+              "tagId": "ns=3;i=16844032",
+              "yAxisIndex": 1,
+              "borderWidth": 1,
+              "itemStyle": {
+                "borderColor": "#01579b",
+                "borderWidth": 1,
+                "borderRadius": [
+                  5,
+                  5,
+                  0,
+                  0
+                ],
+                "shadowColor": "rgba(0,0,0,0.1)"
+              },
+              "deviceId": {
+                "$oid": "68fb31dc7a62181630094b80"
+              }
+            },
+            {
+              "name": "AMS-SIF401 (m³/h) aaaaaa",
+              "type": "bar",
+              "data": [],
+              "tagId": "ns=3;i=16844032",
+              "yAxisIndex": 1,
+              "borderWidth": 1,
+              "itemStyle": {
+                "borderColor": "#01579b",
+                "borderWidth": 1,
+                "borderRadius": [
+                  5,
+                  5,
+                  0,
+                  0
+                ],
+                "shadowColor": "rgba(0,0,0,0.1)"
+              },
+              "deviceId": {
+                "$oid": "69250c721b8d43e56e72b94d"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "chart",
+        "option": {
+          "title": {
+            "text": "Air consumption of station / Total air consumption (m³)",
+            "top": -5
+          },
+          "legend": {
+            "bottom": 10
+          },
+          "backgroundColor": "transparent",
+          "toolbox": {
+            "show": true,
+            "feature": {
+              "mark": {
+                "show": true
+              },
+              "dataView": {
+                "show": true,
+                "readOnly": false
+              },
+              "restore": {
+                "show": true
+              },
+              "saveAsImage": {
+                "show": true
+              }
+            }
+          },
+          "series": [
+            {
+              "name": "Air consumption (m³)",
+              "type": "pie",
+              "center": [
+                "50%",
+                "48%"
+              ],
+              "radius": [
+                30,
+                120
+              ],
+              "roseType": "area",
+              "itemStyle": {
+                "borderRadius": 8
+              },
+              "labelLine": {
+                "length": 30
+              },
+              "label": {
+                "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%} ",
+                "backgroundColor": "#F6F8FC",
+                "borderColor": "#8C8D8E",
+                "borderWidth": 1,
+                "borderRadius": 4,
+                "rich": {
+                  "a": {
+                    "color": "#6E7079",
+                    "lineHeight": 22,
+                    "align": "center"
+                  },
+                  "hr": {
+                    "borderColor": "#8C8D8E",
+                    "width": "100%",
+                    "borderWidth": 1,
+                    "height": 0
+                  },
+                  "b": {
+                    "color": "#4C5058",
+                    "fontSize": 14,
+                    "fontWeight": "bold",
+                    "lineHeight": 33
+                  },
+                  "per": {
+                    "color": "#fff",
+                    "backgroundColor": "#4C5058",
+                    "padding": [
+                      3,
+                      4
+                    ],
+                    "borderRadius": 4
+                  }
+                }
+              },
+              "data": [
+                {
+                  "name": "AMS-SIF401",
+                  "value": 10,
+                  "tagId": "ns=3;i=16843776",
+                  "deviceId": {
+                    "$oid": "692513a61b8d43e56e72b952"
+                  }
+                },
+                {
+                  "name": "AMS-SIF413",
+                  "value": 20,
+                  "tagId": "ns=3;i=16848384",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                },
+                {
+                  "name": "AMS-SIF405",
+                  "value": 30,
+                  "tagId": "ns=3;i=16843776",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                },
+                {
+                  "name": "AMS-SIF402",
+                  "value": 100,
+                  "tagId": "ns=3;i=16848384",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                },
+                {
+                  "name": "AMS-SIF407",
+                  "value": 30,
+                  "tagId": "ns=3;i=16843776",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                },
+                {
+                  "name": "AMS-SIF411",
+                  "value": 100,
+                  "tagId": "ns=3;i=16848384",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "chart",
+        "option": {
+          "title": {
+            "text": "Rank air saving chart",
+            "top": -2
+          },
+          "grid": {
+            "top": 22
+          },
+          "xAxis": {},
+          "yAxis": {
+            "type": "category",
+            "data": [
+              "SIF401",
+              "SIF402",
+              "SIF405",
+              "SIF407",
+              "SIF413"
+            ],
+            "inverse": true,
+            "animationDuration": 300,
+            "animationDurationUpdate": 300
+          },
+          "backgroundColor": "transparent",
+          "series": [
+            {
+              "realtimeSort": true,
+              "type": "bar",
+              "data": [
+                {
+                  "value": 10,
+                  "tagId": "55cba",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                },
+                {
+                  "value": 1,
+                  "tagId": "55cba",
+                  "deviceId": {
+                    "$oid": "68fb31dc7a62181630094b80"
+                  }
+                }
+              ],
+              "label": {
+                "show": true,
+                "position": "right",
+                "valueAnimation": true
+              },
+              "itemStyle": {
+                "borderWidth": 1,
+                "borderRadius": [
+                  0,
+                  12,
+                  12,
+                  0
+                ],
+                "borderColor": "",
+                "color": "hsl(${params.dataIndex * 50}, 70%, 60%)"
+              }
+            }
+          ],
+          "animationDuration": 0,
+          "animationDurationUpdate": 3000,
+          "animationEasing": "linear",
+          "animationEasingUpdate": "linear"
+        }
+      }
+    ]
+  }
+}]

@@ -1,0 +1,22 @@
+{
+  "brokerMqtt": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "protocol": "mqtt",
+    "username": "admin",
+    "password": "public"
+  },
+  "server": {
+    "protocol": "http",
+    "host": "0.0.0.0",
+    "port": 4000
+  },
+  "client": {
+    "protocol": "http",
+    "host": "127.0.0.1",
+    "port": 3000
+  },
+  "user": {
+    "userId": "68e33660b2c3d21a8e2bf750"
+  }
+}

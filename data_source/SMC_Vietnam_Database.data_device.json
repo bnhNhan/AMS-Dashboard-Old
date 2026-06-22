@@ -1,0 +1,3652 @@
+[{
+  "_id": {
+    "$oid": "6901da9e1a54f1971663dbf3"
+  },
+  "subname": {
+    "en": "Station",
+    "vi": "Trạm",
+    "ja": "駅",
+    "ko": "역"
+  },
+  "name": {
+    "en": "AMS-SiF401",
+    "vi": "AMS-SiF401",
+    "ja": "AMS-SiF401",
+    "ko": "AMS-SiF401"
+  },
+  "saveDb": true,
+  "img": "/images/SIF412.png",
+  "index": 0,
+  "mappingI": [
+    {
+      "nodeId": "ns=3;i=16844544",
+      "tagName": "AMS00_PF3A_Pressure",
+      "attributeId": 13,
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "Pressure",
+        "ko": "Pressure"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "handle": "x/1000",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2
+    },
+    {
+      "nodeId": "ns=3;i=16844032",
+      "tagName": "AMS00_PF3A_Flow",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Flow",
+        "vi": "Flow",
+        "ja": "Flow",
+        "ko": "Flow"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.06",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 1.2 && x < 3",
+          "index": 0,
+          "name": {
+            "en": "Flow value exceeds the allowable threshold. The value set for warning is: 0.5 m³/h, The present value is: ",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c2",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          },
+          "unit": {
+            "index": 4,
+            "call": "m³/h",
+            "symbol": "m³/h"
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16843776",
+      "tagName": "AMS00_PF3A_AccumFlow",
+      "attributeId": 13,
+      "index": 2,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Acumualtion",
+        "ja": "Acumualtion",
+        "ko": "Acumualtion"
+      },
+      "saveDb": true,
+      "type": "UINT32",
+      "newType": "UINT32",
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "handle": "x/100",
+      "integ": 2,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "resetDay": 0
+    },
+    {
+      "nodeId": "ns=3;i=16845056",
+      "tagName": "AMS00_PF3A_Status",
+      "attributeId": 13,
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Status",
+        "ja": "Status",
+        "ko": "Status"
+      },
+      "saveDb": true,
+      "type": "SINT8",
+      "newType": "SINT8",
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "handle": "x*1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "expand": [
+        {
+          "type": "Kpi",
+          "name": {},
+          "total": 24,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==1",
+              "name": {
+                "en": "Time On",
+                "vi": "Time On",
+                "ja": "Time On",
+                "ko": "Time On"
+              },
+              "index": 0,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "6f8e3",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "resetDay": 0
+            },
+            {
+              "code": "x==3 || x==2",
+              "name": {
+                "en": "Time saving",
+                "vi": "Time saving",
+                "ja": "Time saving",
+                "ko": "Time saving"
+              },
+              "index": 1,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "1bb7d",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "round": 2,
+              "resetDay": 0
+            },
+            {
+              "code": "x==36",
+              "name": {
+                "en": "Time off",
+                "vi": "Time off",
+                "ja": "Time off",
+                "ko": "Time off"
+              },
+              "index": 2,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "b5154",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": true,
+              "round": 2,
+              "resetDay": 24
+            }
+          ]
+        },
+        {
+          "type": "Data",
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Air saving",
+                "vi": "Air saving",
+                "ja": "Air saving",
+                "ko": "Air saving"
+              },
+              "index": 2,
+              "type": "UINT32",
+              "unit": {
+                "index": 4,
+                "call": "m3"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": ""
+              },
+              "nodeId": "55cba",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "amsSaving": true,
+              "nodeIdFlow": "ns=3;i=16844032",
+              "resetDay": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16844288",
+      "tagName": "AMS00_PF3A_Tem",
+      "attributeId": 13,
+      "index": 3,
+      "name": {
+        "en": "Temperature",
+        "vi": "Nhiệt độ",
+        "ja": "温度",
+        "ko": "온도"
+      },
+      "saveDb": true,
+      "type": "SINT8",
+      "newType": "SINT8",
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "handle": "x*0.1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2
+    }
+  ],
+  "activeLog": false,
+  "areaId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "deviceId": {
+    "$oid": "68fb31dc7a62181630094b80"
+  },
+  "userId": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "createdAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "view": [
+    {
+      "nodeId": "ns=3;i=16845056",
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Trang thái",
+        "ja": "状態",
+        "ko": "상태"
+      },
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16844544",
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "プレッシャー",
+        "ko": "압력"
+      },
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16844032",
+      "index": 0,
+      "name": {
+        "en": "Instant flow",
+        "vi": "Lưu lượng tức thời",
+        "ja": "インスタントフロー",
+        "ko": "즉각적인 흐름"
+      },
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 3 && x < 5",
+          "index": 0,
+          "name": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c2",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16843776",
+      "index": 0,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Lựu lượng cộng dồn",
+        "ja": "누적 흐름",
+        "ko": "累積フロー"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "55cba",
+      "index": 0,
+      "name": {
+        "en": "Air saving",
+        "vi": "Khí tiết kiệm",
+        "ja": "空気節約",
+        "ko": "공기 절약"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "default": 0,
+      "energy": 0,
+      "integ": 2,
+      "skip": false,
+      "amsSaving": true,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "totalAccumNodeId": "ns=3;i=16843776",
+      "expand": [
+        "6f8e3",
+        "1bb7d",
+        "b5154"
+      ]
+    }
+  ],
+  "detail": {
+    "chartOption": {
+      "title": {
+        "text": "Graph of all device data"
+      },
+      "tooltip": {
+        "trigger": "axis"
+      },
+      "toolbox": {
+        "show": true,
+        "feature": {
+          "dataZoom": {
+            "yAxisIndex": "none"
+          },
+          "dataView": {
+            "readOnly": false
+          },
+          "magicType": {
+            "type": [
+              "line",
+              "bar"
+            ]
+          },
+          "restore": {},
+          "saveAsImage": {}
+        }
+      },
+      "legend": {},
+      "dataZoom": [
+        {
+          "start": 0,
+          "end": 20
+        }
+      ],
+      "xAxis": [
+        {
+          "type": "category",
+          "boundaryGap": false,
+          "data": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "tagId": "timestamp"
+        }
+      ],
+      "yAxis": [
+        {
+          "type": "value",
+          "name": "°C",
+          "position": "left",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "MPa",
+          "position": "left",
+          "offset": 60
+        },
+        {
+          "type": "value",
+          "name": "m³/h",
+          "position": "right",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "m³",
+          "position": "right",
+          "offset": 60
+        }
+      ],
+      "series": [
+        {
+          "name": "Pressure",
+          "type": "line",
+          "symbol": "none",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 1,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844544",
+          "handle": "keep"
+        },
+        {
+          "name": "Flow",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 2,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844032",
+          "handle": "keep"
+        },
+        {
+          "name": "Acumualtion",
+          "type": "bar",
+          "stack": "Acumualtion",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)",
+            "color": "red"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [
+            10,
+            20,
+            30
+          ],
+          "tagId": "ns=3;i=16843776",
+          "handle": "sub"
+        },
+        {
+          "name": "Air saving",
+          "type": "bar",
+          "stack": "Acumualtion",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              5,
+              5,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [
+            10,
+            20,
+            30
+          ],
+          "tagId": "55cba",
+          "handle": "keep"
+        }
+      ]
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "690c5644c309308c0f27ec45"
+  },
+  "subname": {
+    "en": "Station",
+    "vi": "Trạm",
+    "ja": "駅",
+    "ko": "역"
+  },
+  "name": {
+    "en": "AMS-SiF413",
+    "vi": "AMS-SiF413",
+    "ja": "AMS-SiF413",
+    "ko": "AMS-SiF413"
+  },
+  "saveDb": true,
+  "img": "/images/SIF412.png",
+  "index": 0,
+  "mappingI": [
+    {
+      "nodeId": "ns=3;i=16849152",
+      "tagName": "AMS00_PF3A_Pressure",
+      "attributeId": 13,
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "Pressure",
+        "ko": "Pressure"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "handle": "x/1000",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16848640",
+      "tagName": "AMS00_PF3A_Flow",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Flow",
+        "vi": "Flow",
+        "ja": "Flow",
+        "ko": "Flow"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.06",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 3 && x < 5",
+          "index": 0,
+          "name": {
+            "en": "Flow value exceeds the allowable threshold. The value set for warning is: 0.5 m³/h, The present value is: ",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c25",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          },
+          "unit": {
+            "index": 4,
+            "call": "m³/h",
+            "symbol": "m³/h"
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848384",
+      "tagName": "AMS00_PF3A_AccumFlow",
+      "attributeId": 13,
+      "index": 2,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Acumualtion",
+        "ja": "Acumualtion",
+        "ko": "Acumualtion"
+      },
+      "saveDb": true,
+      "type": "UINT32",
+      "newType": "UINT32",
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "handle": "x/100",
+      "integ": 2,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16845056",
+      "tagName": "AMS00_PF3A_Status",
+      "attributeId": 13,
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Status",
+        "ja": "Status",
+        "ko": "Status"
+      },
+      "saveDb": true,
+      "type": "SINT8",
+      "newType": "SINT8",
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "handle": "x*1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "expand": [
+        {
+          "type": "Kpi",
+          "name": {},
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==1",
+              "name": {
+                "en": "Time On",
+                "vi": "Time On",
+                "ja": "Time On",
+                "ko": "Time On"
+              },
+              "index": 0,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "6f8e35",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false
+            },
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Time saving",
+                "vi": "Time saving",
+                "ja": "Time saving",
+                "ko": "Time saving"
+              },
+              "index": 1,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "1bb7d5",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "round": 2
+            },
+            {
+              "code": "x==36",
+              "name": {
+                "en": "Time off",
+                "vi": "Time off",
+                "ja": "Time off",
+                "ko": "Time off"
+              },
+              "index": 2,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "b51545",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": true,
+              "round": 2
+            }
+          ]
+        },
+        {
+          "type": "Data",
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Air saving",
+                "vi": "Air saving",
+                "ja": "Air saving",
+                "ko": "Air saving"
+              },
+              "index": 2,
+              "type": "UINT32",
+              "unit": {
+                "index": 4,
+                "call": "m3"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": ""
+              },
+              "nodeId": "55cba5",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "amsSaving": true,
+              "nodeIdFlow": "ns=3;i=16848640"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848896",
+      "tagName": "AMS00_PF3A_Temper",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Temperature",
+        "vi": "Nhiệt độ",
+        "ja": "温度",
+        "ko": "온도"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    }
+  ],
+  "activeLog": false,
+  "areaId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "deviceId": {
+    "$oid": "68fb31dc7a62181630094b80"
+  },
+  "userId": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "createdAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "view": [
+    {
+      "nodeId": "ns=3;i=16845056",
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Trang thái",
+        "ja": "状態",
+        "ko": "상태"
+      },
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16849152",
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "プレッシャー",
+        "ko": "압력"
+      },
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16848640",
+      "index": 0,
+      "name": {
+        "en": "Instant flow",
+        "vi": "Lưu lượng tức thời",
+        "ja": "インスタントフロー",
+        "ko": "즉각적인 흐름"
+      },
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 4 && x < 5",
+          "index": 0,
+          "name": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c25",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848384",
+      "index": 0,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Lựu lượng cộng dồn",
+        "ja": "누적 흐름",
+        "ko": "累積フロー"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "55cba5",
+      "index": 0,
+      "name": {
+        "en": "Air saving",
+        "vi": "Khí tiết kiệm",
+        "ja": "空気節約",
+        "ko": "공기 절약"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "default": 0,
+      "energy": 0,
+      "integ": 2,
+      "skip": false,
+      "amsSaving": true,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "totalAccumNodeId": "ns=3;i=16848640",
+      "expand": [
+        "6f8e35",
+        "1bb7d5",
+        "b51545"
+      ]
+    }
+  ],
+  "lineChart": {
+    "title": {
+      "text": "Pressure and instantaneous flow chart",
+      "top": -2
+    },
+    "tooltip": {
+      "trigger": "axis",
+      "borderWidth": 1,
+      "axisPointer": {
+        "type": "cross"
+      }
+    },
+    "legend": {
+      "top": 25
+    },
+    "toolbox": {
+      "show": true,
+      "feature": {
+        "saveAsImage": {}
+      }
+    },
+    "dataZoom": {
+      "show": false,
+      "start": 0,
+      "end": 100
+    },
+    "xAxis": [
+      {
+        "type": "category",
+        "boundaryGap": true,
+        "data": [],
+        "tagId": "",
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "yAxis": [
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Pressure",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        }
+      },
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Flow",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "backgroundColor": "transparent",
+    "animation": true,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut"
+  },
+  "detail": {
+    "chartOption": {
+      "title": {
+        "text": "Graph of all device data"
+      },
+      "tooltip": {
+        "trigger": "axis"
+      },
+      "toolbox": {
+        "show": true,
+        "feature": {
+          "dataZoom": {
+            "yAxisIndex": "none"
+          },
+          "dataView": {
+            "readOnly": false
+          },
+          "magicType": {
+            "type": [
+              "line",
+              "bar"
+            ]
+          },
+          "restore": {},
+          "saveAsImage": {}
+        }
+      },
+      "legend": {},
+      "dataZoom": [
+        {
+          "start": 0,
+          "end": 20
+        }
+      ],
+      "xAxis": [
+        {
+          "type": "category",
+          "boundaryGap": false,
+          "data": [],
+          "tagId": "timestamp"
+        }
+      ],
+      "yAxis": [
+        {
+          "type": "value",
+          "name": "°C",
+          "position": "left",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "MPa",
+          "position": "left",
+          "offset": 60
+        },
+        {
+          "type": "value",
+          "name": "m³/h",
+          "position": "right",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "m³",
+          "position": "right",
+          "offset": 60
+        }
+      ],
+      "series": [
+        {
+          "name": "Pressure",
+          "type": "line",
+          "symbol": "none",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 1,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844544"
+        },
+        {
+          "name": "Flow",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 2,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844032"
+        },
+        {
+          "name": "Acumualtion",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              5,
+              5,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16843776"
+        },
+        {
+          "name": "Air saving",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              5,
+              5,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "55cba"
+        }
+      ]
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "690c6208c309308c0f27ec4f"
+  },
+  "subname": {
+    "en": "Station",
+    "vi": "Trạm",
+    "ja": "駅",
+    "ko": "역"
+  },
+  "name": {
+    "en": "AMS-SiF405",
+    "vi": "AMS-SiF405",
+    "ja": "AMS-SiF405",
+    "ko": "AMS-SiF405"
+  },
+  "saveDb": true,
+  "img": "/images/SIF412.png",
+  "index": 0,
+  "mappingI": [
+    {
+      "nodeId": "ns=3;i=16849152",
+      "tagName": "AMS00_PF3A_Pressure",
+      "attributeId": 13,
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "Pressure",
+        "ko": "Pressure"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "handle": "x/1000",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16849920",
+      "tagName": "AMS00_PF3A_Flow",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Flow",
+        "vi": "Flow",
+        "ja": "Flow",
+        "ko": "Flow"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.05",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 5 && x < 6",
+          "index": 0,
+          "name": {
+            "en": "Flow value exceeds the allowable threshold. The value set for warning is: 0.5 m³/h, The present value is: ",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c25",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          },
+          "unit": {
+            "index": 4,
+            "call": "m³/h",
+            "symbol": "m³/h"
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848384",
+      "tagName": "AMS00_PF3A_AccumFlow",
+      "attributeId": 13,
+      "index": 2,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Acumualtion",
+        "ja": "Acumualtion",
+        "ko": "Acumualtion"
+      },
+      "saveDb": true,
+      "type": "UINT32",
+      "newType": "UINT32",
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "handle": "x/100",
+      "integ": 2,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16845056",
+      "tagName": "AMS00_PF3A_Status",
+      "attributeId": 13,
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Status",
+        "ja": "Status",
+        "ko": "Status"
+      },
+      "saveDb": true,
+      "type": "SINT8",
+      "newType": "SINT8",
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "handle": "x*1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "expand": [
+        {
+          "type": "Kpi",
+          "name": {},
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==1",
+              "name": {
+                "en": "Time On",
+                "vi": "Time On",
+                "ja": "Time On",
+                "ko": "Time On"
+              },
+              "index": 0,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "6f8e35",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false
+            },
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Time saving",
+                "vi": "Time saving",
+                "ja": "Time saving",
+                "ko": "Time saving"
+              },
+              "index": 1,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "1bb7d5",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "round": 2
+            },
+            {
+              "code": "x==36",
+              "name": {
+                "en": "Time off",
+                "vi": "Time off",
+                "ja": "Time off",
+                "ko": "Time off"
+              },
+              "index": 2,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "b51545",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": true,
+              "round": 2
+            }
+          ]
+        },
+        {
+          "type": "Data",
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Air saving",
+                "vi": "Air saving",
+                "ja": "Air saving",
+                "ko": "Air saving"
+              },
+              "index": 2,
+              "type": "UINT32",
+              "unit": {
+                "index": 4,
+                "call": "m3"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": ""
+              },
+              "nodeId": "55cba5",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "amsSaving": true,
+              "nodeIdFlow": "ns=3;i=16848640"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848896",
+      "tagName": "AMS00_PF3A_Temper",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Temperature",
+        "vi": "Nhiệt độ",
+        "ja": "温度",
+        "ko": "온도"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    }
+  ],
+  "activeLog": false,
+  "areaId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "deviceId": {
+    "$oid": "68fb31dc7a62181630094b80"
+  },
+  "userId": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "createdAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "view": [
+    {
+      "nodeId": "ns=3;i=16845056",
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Trang thái",
+        "ja": "状態",
+        "ko": "상태"
+      },
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16849152",
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "プレッシャー",
+        "ko": "압력"
+      },
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16849920",
+      "index": 0,
+      "name": {
+        "en": "Instant flow",
+        "vi": "Lưu lượng tức thời",
+        "ja": "インスタントフロー",
+        "ko": "즉각적인 흐름"
+      },
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 4 && x < 5",
+          "index": 0,
+          "name": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c25",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848384",
+      "index": 0,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Lựu lượng cộng dồn",
+        "ja": "누적 흐름",
+        "ko": "累積フロー"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "55cba5",
+      "index": 0,
+      "name": {
+        "en": "Air saving",
+        "vi": "Khí tiết kiệm",
+        "ja": "空気節約",
+        "ko": "공기 절약"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "default": 0,
+      "energy": 0,
+      "integ": 2,
+      "skip": false,
+      "amsSaving": true,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "totalAccumNodeId": "ns=3;i=16848640",
+      "expand": [
+        "6f8e35",
+        "1bb7d5",
+        "b51545"
+      ]
+    }
+  ],
+  "lineChart": {
+    "title": {
+      "text": "Pressure and instantaneous flow chart",
+      "top": -2
+    },
+    "tooltip": {
+      "trigger": "axis",
+      "borderWidth": 1,
+      "axisPointer": {
+        "type": "cross"
+      }
+    },
+    "legend": {
+      "top": 25
+    },
+    "toolbox": {
+      "show": true,
+      "feature": {
+        "saveAsImage": {}
+      }
+    },
+    "dataZoom": {
+      "show": false,
+      "start": 0,
+      "end": 100
+    },
+    "xAxis": [
+      {
+        "type": "category",
+        "boundaryGap": true,
+        "data": [],
+        "tagId": "",
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "yAxis": [
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Pressure",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        }
+      },
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Flow",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "backgroundColor": "transparent",
+    "animation": true,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut"
+  },
+  "detail": {
+    "chartOption": {
+      "title": {
+        "text": "Graph of all device data"
+      },
+      "tooltip": {
+        "trigger": "axis"
+      },
+      "toolbox": {
+        "show": true,
+        "feature": {
+          "dataZoom": {
+            "yAxisIndex": "none"
+          },
+          "dataView": {
+            "readOnly": false
+          },
+          "magicType": {
+            "type": [
+              "line",
+              "bar"
+            ]
+          },
+          "restore": {},
+          "saveAsImage": {}
+        }
+      },
+      "legend": {},
+      "dataZoom": [
+        {
+          "start": 0,
+          "end": 20
+        }
+      ],
+      "xAxis": [
+        {
+          "type": "category",
+          "boundaryGap": false,
+          "data": [],
+          "tagId": "timestamp"
+        }
+      ],
+      "yAxis": [
+        {
+          "type": "value",
+          "name": "°C",
+          "position": "left",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "MPa",
+          "position": "left",
+          "offset": 60
+        },
+        {
+          "type": "value",
+          "name": "m³/h",
+          "position": "right",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "m³",
+          "position": "right",
+          "offset": 60
+        }
+      ],
+      "series": [
+        {
+          "name": "Pressure",
+          "type": "line",
+          "symbol": "none",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 1,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844544"
+        },
+        {
+          "name": "Flow",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 2,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844032"
+        },
+        {
+          "name": "Acumualtion",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16843776"
+        },
+        {
+          "name": "Air saving",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              5,
+              5,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)",
+            "color": "red"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "55cba"
+        }
+      ]
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "690c62cec309308c0f27ec53"
+  },
+  "subname": {
+    "en": "Station",
+    "vi": "Trạm",
+    "ja": "駅",
+    "ko": "역"
+  },
+  "name": {
+    "en": "AMS-SiF407",
+    "vi": "AMS-SiF407",
+    "ja": "AMS-SiF407",
+    "ko": "AMS-SiF407"
+  },
+  "saveDb": true,
+  "img": "/images/SIF412.png",
+  "index": 0,
+  "mappingI": [
+    {
+      "nodeId": "ns=3;i=16844544",
+      "tagName": "AMS00_PF3A_Pressure",
+      "attributeId": 13,
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "Pressure",
+        "ko": "Pressure"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "handle": "x/1000",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16849664",
+      "tagName": "AMS00_PF3A_Flow",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Flow",
+        "vi": "Flow",
+        "ja": "Flow",
+        "ko": "Flow"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.05",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 5 && x < 6",
+          "index": 0,
+          "name": {
+            "en": "Flow value exceeds the allowable threshold. The value set for warning is: 0.5 m³/h, The present value is: ",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c25",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          },
+          "unit": {
+            "index": 4,
+            "call": "m³/h",
+            "symbol": "m³/h"
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848384",
+      "tagName": "AMS00_PF3A_AccumFlow",
+      "attributeId": 13,
+      "index": 2,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Acumualtion",
+        "ja": "Acumualtion",
+        "ko": "Acumualtion"
+      },
+      "saveDb": true,
+      "type": "UINT32",
+      "newType": "UINT32",
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "handle": "x/100",
+      "integ": 2,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16845056",
+      "tagName": "AMS00_PF3A_Status",
+      "attributeId": 13,
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Status",
+        "ja": "Status",
+        "ko": "Status"
+      },
+      "saveDb": true,
+      "type": "SINT8",
+      "newType": "SINT8",
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "handle": "x*1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "expand": [
+        {
+          "type": "Kpi",
+          "name": {},
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==1",
+              "name": {
+                "en": "Time On",
+                "vi": "Time On",
+                "ja": "Time On",
+                "ko": "Time On"
+              },
+              "index": 0,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "6f8e35",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false
+            },
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Time saving",
+                "vi": "Time saving",
+                "ja": "Time saving",
+                "ko": "Time saving"
+              },
+              "index": 1,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "1bb7d5",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "round": 2
+            },
+            {
+              "code": "x==36",
+              "name": {
+                "en": "Time off",
+                "vi": "Time off",
+                "ja": "Time off",
+                "ko": "Time off"
+              },
+              "index": 2,
+              "type": "NUMBER",
+              "unit": {
+                "index": 6,
+                "call": "h"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": "red"
+              },
+              "nodeId": "b51545",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": true,
+              "round": 2
+            }
+          ]
+        },
+        {
+          "type": "Data",
+          "total": 1440,
+          "unit": {
+            "index": 0,
+            "call": "none"
+          },
+          "value": [
+            {
+              "code": "x==3",
+              "name": {
+                "en": "Air saving",
+                "vi": "Air saving",
+                "ja": "Air saving",
+                "ko": "Air saving"
+              },
+              "index": 2,
+              "type": "UINT32",
+              "unit": {
+                "index": 4,
+                "call": "m3"
+              },
+              "handle": "a+1",
+              "style": {
+                "color": ""
+              },
+              "nodeId": "55cba5",
+              "saveDb": true,
+              "default": 0,
+              "energy": 0,
+              "integ": 2,
+              "skip": false,
+              "amsSaving": true,
+              "nodeIdFlow": "ns=3;i=16848640"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848896",
+      "tagName": "AMS00_PF3A_Temper",
+      "attributeId": 13,
+      "index": 1,
+      "name": {
+        "en": "Temperature",
+        "vi": "Nhiệt độ",
+        "ja": "温度",
+        "ko": "온도"
+      },
+      "saveDb": true,
+      "type": "UINT16",
+      "newType": "UINT16",
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "handle": "x*0.1",
+      "integ": 0,
+      "default": 0,
+      "code": "x>=0",
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    }
+  ],
+  "activeLog": false,
+  "areaId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "deviceId": {
+    "$oid": "68fb31dc7a62181630094b80"
+  },
+  "userId": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "createdAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T07:59:24.698Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "view": [
+    {
+      "nodeId": "ns=3;i=16845056",
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Trang thái",
+        "ja": "状態",
+        "ko": "상태"
+      },
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16844544",
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "プレッシャー",
+        "ko": "압력"
+      },
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16849664",
+      "index": 0,
+      "name": {
+        "en": "Instant flow",
+        "vi": "Lưu lượng tức thời",
+        "ja": "インスタントフロー",
+        "ko": "즉각적인 흐름"
+      },
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "war": [
+        {
+          "code": "x > 4 && x < 5",
+          "index": 0,
+          "name": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c25",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "ns=3;i=16848384",
+      "index": 0,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Lựu lượng cộng dồn",
+        "ja": "누적 흐름",
+        "ko": "累積フロー"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "nodeId": "55cba5",
+      "index": 0,
+      "name": {
+        "en": "Air saving",
+        "vi": "Khí tiết kiệm",
+        "ja": "空気節約",
+        "ko": "공기 절약"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "default": 0,
+      "energy": 0,
+      "integ": 2,
+      "skip": false,
+      "amsSaving": true,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "totalAccumNodeId": "ns=3;i=16848640",
+      "expand": [
+        "6f8e35",
+        "1bb7d5",
+        "b51545"
+      ]
+    }
+  ],
+  "lineChart": {
+    "title": {
+      "text": "Pressure and instantaneous flow chart",
+      "top": -2
+    },
+    "tooltip": {
+      "trigger": "axis",
+      "borderWidth": 1,
+      "axisPointer": {
+        "type": "cross"
+      }
+    },
+    "legend": {
+      "top": 25
+    },
+    "toolbox": {
+      "show": true,
+      "feature": {
+        "saveAsImage": {}
+      }
+    },
+    "dataZoom": {
+      "show": false,
+      "start": 0,
+      "end": 100
+    },
+    "xAxis": [
+      {
+        "type": "category",
+        "boundaryGap": true,
+        "data": [],
+        "tagId": "",
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "yAxis": [
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Pressure",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        }
+      },
+      {
+        "tagId": "",
+        "type": "value",
+        "scale": true,
+        "name": "Flow",
+        "boundaryGap": [
+          0.2,
+          0.2
+        ],
+        "splitLine": {
+          "show": true
+        }
+      }
+    ],
+    "backgroundColor": "transparent",
+    "animation": true,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut"
+  },
+  "detail": {
+    "chartOption": {
+      "title": {
+        "text": "Graph of all device data"
+      },
+      "tooltip": {
+        "trigger": "axis"
+      },
+      "toolbox": {
+        "show": true,
+        "feature": {
+          "dataZoom": {
+            "yAxisIndex": "none"
+          },
+          "dataView": {
+            "readOnly": false
+          },
+          "magicType": {
+            "type": [
+              "line",
+              "bar"
+            ]
+          },
+          "restore": {},
+          "saveAsImage": {}
+        }
+      },
+      "legend": {},
+      "dataZoom": [
+        {
+          "start": 0,
+          "end": 20
+        }
+      ],
+      "xAxis": [
+        {
+          "type": "category",
+          "boundaryGap": false,
+          "data": [],
+          "tagId": "timestamp"
+        }
+      ],
+      "yAxis": [
+        {
+          "type": "value",
+          "name": "°C",
+          "position": "left",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "MPa",
+          "position": "left",
+          "offset": 60
+        },
+        {
+          "type": "value",
+          "name": "m³/h",
+          "position": "right",
+          "offset": 0
+        },
+        {
+          "type": "value",
+          "name": "m³",
+          "position": "right",
+          "offset": 60
+        }
+      ],
+      "series": [
+        {
+          "name": "Pressure",
+          "type": "line",
+          "symbol": "none",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 1,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844544"
+        },
+        {
+          "name": "Flow",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 2,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16844032"
+        },
+        {
+          "name": "Acumualtion",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              5,
+              5,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "ns=3;i=16843776"
+        },
+        {
+          "name": "Air saving",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "borderColor": "#01579b",
+            "borderWidth": 1,
+            "borderRadius": [
+              5,
+              5,
+              0,
+              0
+            ],
+            "shadowColor": "rgba(0,0,0,0.1)"
+          },
+          "barWidth": 0,
+          "yAxisIndex": 3,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": [],
+          "tagId": "55cba"
+        }
+      ]
+    }
+  }
+}]

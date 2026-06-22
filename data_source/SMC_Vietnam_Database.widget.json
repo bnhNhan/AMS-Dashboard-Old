@@ -1,0 +1,619 @@
+[{
+  "_id": {
+    "$oid": "691d9422d8b00e04a7830519"
+  },
+  "adminId": {
+    "$oid": "68e34b8bb2c3d21a8e2bf753"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "viewId": {
+    "$oid": "69169f33517f7f8182239470"
+  },
+  "subname": {
+    "en": "Station",
+    "vi": "Trạm",
+    "ja": "駅",
+    "ko": "역"
+  },
+  "name": {
+    "en": "AMS-SiF401",
+    "vi": "AMS-SiF401",
+    "ja": "AMS-SiF401",
+    "ko": "AMS-SiF401"
+  },
+  "img": "/images/SIF412.png",
+  "detail": [
+    {
+      "type": "pie",
+      "option": {
+        "title": {
+          "text": "Graph total data",
+          "top": 0
+        },
+        "tooltip": {
+          "trigger": "item",
+          "formatter": "{a} <br/>{b}: {c} ({d}%)"
+        },
+        "toolbox": {
+          "show": true,
+          "feature": {
+            "dataView": {
+              "readOnly": false
+            },
+            "restore": {},
+            "saveAsImage": {}
+          }
+        },
+        "legend": {
+          "orient": "vertical",
+          "left": 10,
+          "top": 30
+        },
+        "series": [
+          {
+            "name": "Time (hours)",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [
+              0,
+              "28%"
+            ],
+            "itemStyle": {
+              "borderRadius": 8
+            },
+            "label": {
+              "position": "inner",
+              "fontSize": 14,
+              "formatter": "{d}%"
+            },
+            "data": [
+              {
+                "value": 0,
+                "name": "Time operation",
+                "tagId": "6f8e3",
+                "itemStyle": {
+                  "color": "#4CAF50"
+                }
+              },
+              {
+                "value": 0,
+                "name": "Time off",
+                "tagId": "b5154",
+                "itemStyle": {
+                  "color": "#F44336"
+                }
+              },
+              {
+                "value": 0,
+                "name": "Time standby",
+                "tagId": "1bb7d",
+                "itemStyle": {
+                  "color": "#FFC107"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Air (m3)",
+            "type": "pie",
+            "radius": [
+              "40%",
+              "58%"
+            ],
+            "labelLine": {
+              "length": 15
+            },
+            "itemStyle": {
+              "borderRadius": 8
+            },
+            "label": {
+              "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%} ",
+              "backgroundColor": "#F6F8FC",
+              "borderColor": "#8C8D8E",
+              "borderWidth": 1,
+              "borderRadius": 4,
+              "rich": {
+                "a": {
+                  "color": "#6E7079",
+                  "lineHeight": 22,
+                  "align": "center"
+                },
+                "hr": {
+                  "borderColor": "#8C8D8E",
+                  "width": "100%",
+                  "borderWidth": 1,
+                  "height": 0
+                },
+                "b": {
+                  "color": "#4C5058",
+                  "fontSize": 14,
+                  "fontWeight": "bold",
+                  "lineHeight": 33
+                },
+                "per": {
+                  "color": "#fff",
+                  "backgroundColor": "#4C5058",
+                  "padding": [
+                    3,
+                    4
+                  ],
+                  "borderRadius": 4
+                }
+              }
+            },
+            "data": [
+              {
+                "value": 0,
+                "name": "Air comsumtion",
+                "tagId": "ns=3;i=16843776"
+              },
+              {
+                "value": 0,
+                "name": "Air saving",
+                "tagId": "55cba"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "line",
+      "option": {
+        "title": {
+          "text": "Graph of all device data",
+          "left": 0
+        },
+        "tooltip": {
+          "trigger": "axis"
+        },
+        "toolbox": {
+          "show": true,
+          "feature": {
+            "dataZoom": {
+              "yAxisIndex": "none"
+            },
+            "dataView": {
+              "readOnly": false
+            },
+            "magicType": {
+              "type": [
+                "line",
+                "bar"
+              ]
+            },
+            "restore": {},
+            "saveAsImage": {}
+          }
+        },
+        "legend": {
+          "type": "scroll",
+          "selected": {
+            "Flow": false,
+            "Pressure": false
+          }
+        },
+        "dataZoom": [
+          {
+            "start": 0,
+            "end": 50
+          }
+        ],
+        "xAxis": [
+          {
+            "type": "category",
+            "boundaryGap": true,
+            "data": [],
+            "tagId": "timestamp"
+          }
+        ],
+        "yAxis": [
+          {
+            "type": "value",
+            "name": "°C",
+            "position": "left",
+            "offset": 0
+          },
+          {
+            "type": "value",
+            "name": "MPa",
+            "position": "left",
+            "offset": 40
+          },
+          {
+            "type": "value",
+            "name": "m³/h",
+            "position": "right",
+            "offset": 0
+          },
+          {
+            "type": "value",
+            "name": "m³",
+            "position": "right",
+            "offset": 40
+          },
+          {
+            "type": "value",
+            "name": "hours",
+            "position": "right",
+            "offset": 80
+          }
+        ],
+        "series": [
+          {
+            "name": "Pressure",
+            "type": "line",
+            "symbol": "none",
+            "stack": "",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "",
+              "borderWidth": 0,
+              "borderColor": ""
+            },
+            "yAxisIndex": 1,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "ns=3;i=16844544"
+          },
+          {
+            "name": "Flow",
+            "type": "line",
+            "stack": "",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "#CC00FF",
+              "borderColor": "#01579b",
+              "borderWidth": 1,
+              "borderRadius": [
+                5,
+                5,
+                0,
+                0
+              ],
+              "shadowColor": "rgba(0,0,0,0.1)"
+            },
+            "yAxisIndex": 2,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "ns=3;i=16844032"
+          },
+          {
+            "name": "Acumualtion",
+            "type": "bar",
+            "stack": "a",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "#0099FF",
+              "borderColor": "#01579b",
+              "borderWidth": 1,
+              "borderRadius": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shadowColor": "rgba(0,0,0,0.1)"
+            },
+            "yAxisIndex": 3,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "ns=3;i=16843776"
+          },
+          {
+            "name": "Air saving",
+            "type": "bar",
+            "stack": "a",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "#33FFFF",
+              "borderColor": "#01579b",
+              "borderWidth": 1,
+              "borderRadius": [
+                5,
+                5,
+                0,
+                0
+              ],
+              "shadowColor": "rgba(0,0,0,0.1)"
+            },
+            "yAxisIndex": 3,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "55cba"
+          },
+          {
+            "name": "Time Off",
+            "type": "bar",
+            "stack": "time",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "#DD0000",
+              "borderColor": "#01579b",
+              "borderWidth": 1,
+              "borderRadius": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shadowColor": "rgba(0,0,0,0.1)"
+            },
+            "barWidth": 5,
+            "yAxisIndex": 4,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "b5154"
+          },
+          {
+            "name": "Time Operation",
+            "type": "bar",
+            "stack": "time",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "#00FF00",
+              "borderColor": "#01579b",
+              "borderWidth": 1,
+              "borderRadius": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shadowColor": "rgba(0,0,0,0.1)"
+            },
+            "barWidth": 5,
+            "yAxisIndex": 4,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "6f8e3"
+          },
+          {
+            "name": "Time standby",
+            "type": "bar",
+            "stack": "time",
+            "emphasis": {
+              "focus": "series"
+            },
+            "itemStyle": {
+              "color": "#33FFFF",
+              "borderColor": "#01579b",
+              "borderWidth": 1,
+              "borderRadius": [
+                5,
+                5,
+                0,
+                0
+              ],
+              "shadowColor": "rgba(0,0,0,0.1)"
+            },
+            "barWidth": 5,
+            "yAxisIndex": 4,
+            "label": {
+              "show": false,
+              "formatter": ""
+            },
+            "data": [],
+            "tagId": "55cba"
+          }
+        ]
+      }
+    }
+  ],
+  "data": [
+    {
+      "nodeId": "ns=3;i=16844544",
+      "index": 0,
+      "name": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "プレッシャー",
+        "ko": "압력"
+      },
+      "unit": {
+        "index": 1,
+        "call": "mpa"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "deviceId": ""
+    },
+    {
+      "nodeId": "ns=3;i=16845056",
+      "index": 3,
+      "name": {
+        "en": "Status",
+        "vi": "Trang thái",
+        "ja": "状態",
+        "ko": "상태"
+      },
+      "unit": {
+        "index": 0,
+        "call": "none"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "deviceId": {
+        "$oid": "68fb31dc7a62181630094b80"
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16844032",
+      "index": 0,
+      "name": {
+        "en": "Instant flow",
+        "vi": "Lưu lượng tức thời",
+        "ja": "インスタントフロー",
+        "ko": "즉각적인 흐름"
+      },
+      "unit": {
+        "index": 3,
+        "call": "m3h"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "war": [
+        {
+          "code": "x > 3 && x < 5",
+          "index": 0,
+          "name": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "alertTitle": {},
+          "discription": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "guide": {
+            "en": "Cảnh Báo",
+            "vi": "Cảnh Báo",
+            "ja": "Cảnh Báo",
+            "ko": "Cảnh Báo"
+          },
+          "action": [
+            "Speaker",
+            "SMS",
+            "Email",
+            "WhatsApp"
+          ],
+          "type": {
+            "value": "alert",
+            "index": 0
+          },
+          "log": true,
+          "nodeId": "f35c2",
+          "source": {
+            "email": [
+              "bui.hieunhan@smc.com",
+              "bnhieunhan@gmail.com"
+            ]
+          }
+        }
+      ],
+      "deviceId": {
+        "$oid": "68fb31dc7a62181630094b80"
+      }
+    },
+    {
+      "nodeId": "ns=3;i=16843776",
+      "index": 0,
+      "name": {
+        "en": "Acumualtion",
+        "vi": "Lựu lượng cộng dồn",
+        "ja": "누적 흐름",
+        "ko": "累積フロー"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "integ": 0,
+      "default": 0,
+      "energy": 0,
+      "round": 2,
+      "deviceId": {
+        "$oid": "68fb31dc7a62181630094b80"
+      }
+    },
+    {
+      "nodeId": "55cba",
+      "index": 0,
+      "name": {
+        "en": "Air saving",
+        "vi": "Khí tiết kiệm",
+        "ja": "空気節約",
+        "ko": "공기 절약"
+      },
+      "unit": {
+        "index": 4,
+        "call": "m3"
+      },
+      "default": 0,
+      "energy": 0,
+      "integ": 2,
+      "skip": false,
+      "amsSaving": true,
+      "round": 2,
+      "chart": {
+        "series": {
+          "name": "",
+          "type": "bar",
+          "stack": "",
+          "emphasis": {
+            "focus": "series"
+          },
+          "itemStyle": {
+            "color": "",
+            "borderWidth": 0,
+            "borderColor": ""
+          },
+          "barWidth": 0,
+          "yAxisIndex": 0,
+          "label": {
+            "show": false,
+            "formatter": ""
+          },
+          "data": []
+        }
+      },
+      "totalAccumNodeId": "ns=3;i=16843776",
+      "expand": [
+        "6f8e3",
+        "1bb7d",
+        "b5154"
+      ],
+      "deviceId": {
+        "$oid": "68fb31dc7a62181630094b80"
+      }
+    }
+  ],
+  "dataDeviceId": {
+    "$oid": "6901da9e1a54f1971663dbf3"
+  },
+  "deviceId": {
+    "$oid": "68fb31dc7a62181630094b80"
+  }
+}]

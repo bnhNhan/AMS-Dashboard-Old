@@ -1,0 +1,95 @@
+[{
+  "_id": {
+    "$oid": "68fb31dc7a62181630094b80"
+  },
+  "name": "EXW1",
+  "productId": "21321",
+  "img": "",
+  "protocol": "opc-ua",
+  "setting": {
+    "OPCUAClient": {
+      "requestedSessionTimeout": 1800000,
+      "connectionStrategy": {
+        "maxRetry": 3,
+        "initialDelay": 1000,
+        "maxDelay": 10000,
+        "randomisationFactor": 0.5
+      },
+      "securityMode": 1,
+      "securityPolicy": "None",
+      "endpointMustExist": false
+    },
+    "connect": {
+      "ip": "192.168.1.21",
+      "port": 4840,
+      "protocol": "opc.tcp"
+    },
+    "createSession": {
+      "type": 1,
+      "userName": "admin",
+      "password": "admin"
+    },
+    "createSubscription2": {
+      "requestedPublishingInterval": 1000,
+      "requestedLifetimeCount": 100,
+      "requestedMaxKeepAliveCount": 10,
+      "maxNotificationsPerPublish": 100,
+      "publishingEnabled": true,
+      "priority": 1
+    },
+    "monitorItems": {
+      "itemsToMonitor": [],
+      "requestedParameters": {
+        "samplingInterval": 1000,
+        "discardOldest": true,
+        "queueSize": 10
+      },
+      "timestampsToReturn": 2
+    }
+  },
+  "areaId": {
+    "$oid": "690c4588c97ca531ac3ef225"
+  },
+  "userId": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "cycle": {
+    "saveDb": 60000,
+    "main": 1000
+  },
+  "bridge": [
+    {
+      "id": "",
+      "protocol": "mqtt",
+      "host": "127.0.0.1",
+      "port": 1883,
+      "cycle": 1000,
+      "topic": "",
+      "username": "",
+      "password": ""
+    }
+  ],
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "createdAt": {
+    "$date": "2025-10-24T07:59:24.690Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T07:59:24.690Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "dataDevice": [
+    {
+      "$oid": "6901da9e1a54f1971663dbf3"
+    }
+  ]
+}]

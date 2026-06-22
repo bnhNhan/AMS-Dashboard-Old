@@ -1,0 +1,100 @@
+[{
+  "_id": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "password": "$2b$10$ZhzqZo4G74xjTtup65scDevKO/0//i91eK2eeDz/yYuSmGMlAOkIu",
+  "username": "bui.hieunhan@smc.com",
+  "side": "root",
+  "level": 0,
+  "facility": {
+    "$oid": "68e33660b2c3d21a8e2bf751"
+  },
+  "children": [
+    {
+      "$oid": "68e33660b2c3d21a8e2bf74f"
+    }
+  ],
+  "rule": {
+    "$oid": "68e33660b2c3d21a8e2bf752"
+  },
+  "createdAt": {
+    "$date": "2025-10-06T03:24:16.379Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T03:24:16.379Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "password": "$2b$10$LX/4myqx2bTjCsCNiLEI5eg8q0ctyfHMwBKDlMLIReHLHou593Pwu",
+  "username": "bui.hieunhan1@smc.com",
+  "side": "admin",
+  "level": 1,
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "facility": {
+    "$oid": "68e33660b2c3d21a8e2bf751"
+  },
+  "children": [
+    {
+      "$oid": "68e33660b2c3d21a8e2bf750"
+    }
+  ],
+  "rule": {
+    "$oid": "68e33660b2c3d21a8e2bf752"
+  },
+  "createdAt": {
+    "$date": "2025-10-06T03:24:16.448Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T03:24:16.448Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e33660b2c3d21a8e2bf750"
+  },
+  "password": "$2b$10$PyDMyuV3HCJBeJTZLXv8AuRManay2eJbEPPKZQB2y3kPA8BOiWBqu",
+  "username": "bui.hieunhan2@smc.com",
+  "side": "server",
+  "level": 2,
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "facility": {
+    "$oid": "68e33660b2c3d21a8e2bf751"
+  },
+  "rule": {
+    "$oid": "68e33660b2c3d21a8e2bf752"
+  },
+  "createdAt": {
+    "$date": "2025-10-06T03:24:16.515Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T03:24:16.515Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  }
+}]

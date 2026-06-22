@@ -1,0 +1,542 @@
+[{
+  "_id": {
+    "$oid": "68e33660b2c3d21a8e2bf751"
+  },
+  "rootId": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "adminId": {
+    "$oid": "68e33660b2c3d21a8e2bf74f"
+  },
+  "language": [
+    {
+      "name": "en",
+      "label": "English"
+    },
+    {
+      "name": "vi",
+      "label": "Vietnamese"
+    },
+    {
+      "name": "ja",
+      "label": "Japanese"
+    },
+    {
+      "name": "ko",
+      "label": "Korean"
+    }
+  ],
+  "unit": [
+    {
+      "name": {
+        "en": "No unit (None)",
+        "vi": "Không đơn vị (Không)",
+        "ja": "単位なし (なし)",
+        "ko": "없음 (없음)"
+      },
+      "category": "none",
+      "description": {
+        "en": "No unit",
+        "vi": "Không đơn vị",
+        "ja": "単位なし",
+        "ko": "없음"
+      },
+      "base": "none",
+      "units": [
+        {
+          "key": "none",
+          "name": {
+            "en": "",
+            "vi": "",
+            "ja": "",
+            "ko": ""
+          },
+          "symbol": "",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Pressure (Mpa)",
+        "vi": "Áp suất (Mpa)",
+        "ja": "圧力 (メガパスカル)",
+        "ko": "압력 (메가 파스칼)"
+      },
+      "category": "pressure",
+      "description": {
+        "en": "Pressure",
+        "vi": "Áp suất",
+        "ja": "圧力",
+        "ko": "압력"
+      },
+      "base": "mpa",
+      "units": [
+        {
+          "key": "mpa",
+          "name": {
+            "en": "Mega Pascal",
+            "vi": "Mega Pascal",
+            "ja": "メガパスカル",
+            "ko": "메가 파스칼"
+          },
+          "symbol": "MPa",
+          "handle": "*1"
+        },
+        {
+          "key": "bar",
+          "name": {
+            "en": "Bar",
+            "vi": "Bar",
+            "ja": "バール",
+            "ko": "바"
+          },
+          "symbol": "bar",
+          "handle": "*0.1"
+        },
+        {
+          "key": "psi",
+          "name": {
+            "en": "Pound per square inch",
+            "vi": "Pound per square inch",
+            "ja": "ポンド毎平方インチ",
+            "ko": "파운드 퍼 스퀘어 イン치"
+          },
+          "symbol": "psi",
+          "handle": "*0.00689476"
+        },
+        {
+          "key": "kpa",
+          "name": {
+            "en": "Kilopascal",
+            "vi": "Kilopascal",
+            "ja": "キロパスカル",
+            "ko": "킬로 파ス칼"
+          },
+          "symbol": "kPa",
+          "handle": "*0.001"
+        },
+        {
+          "key": "mmhg",
+          "name": {
+            "en": "Millimeter of mercury",
+            "vi": "Millimeter of mercury",
+            "ja": "ミリメートル水銀柱",
+            "ko": "밀리미터 수은 기둥"
+          },
+          "symbol": "mmHg",
+          "handle": "*0.000133322"
+        },
+        {
+          "key": "inhg",
+          "name": {
+            "en": "Inch of mercury",
+            "vi": "Inch of mercury",
+            "ja": "インチ水銀柱",
+            "ko": "인치 수은 기둥"
+          },
+          "symbol": "inHg",
+          "handle": "*0.00338639"
+        },
+        {
+          "key": "mmwc",
+          "name": {
+            "en": "Millimeter of water column",
+            "vi": "Millimeter of water column",
+            "ja": "ミリメートル水柱",
+            "ko": "밀리미터 물 기둥"
+          },
+          "symbol": "mmWC",
+          "handle": "*0.00000980665"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Temperature (°C)",
+        "vi": "Nhiệt độ (°C)",
+        "ja": "温度 (°C)",
+        "ko": "온도 (°C)"
+      },
+      "category": "temperature",
+      "description": {
+        "en": "Temperature",
+        "vi": "Nhiệt độ",
+        "ja": "温度",
+        "ko": "온도"
+      },
+      "base": "c",
+      "units": [
+        {
+          "key": "c",
+          "name": {
+            "en": "Celsius",
+            "vi": "Celsius",
+            "ja": "セルシウス",
+            "ko": "섭씨"
+          },
+          "symbol": "°C",
+          "handle": "*1"
+        },
+        {
+          "key": "f",
+          "name": {
+            "en": "Fahrenheit",
+            "vi": "Fahrenheit",
+            "ja": "ファーレンハイト",
+            "ko": "화씨"
+          },
+          "symbol": "°F",
+          "handle": "*1.8+32"
+        },
+        {
+          "key": "k",
+          "name": {
+            "en": "Kelvin",
+            "vi": "Kelvin",
+            "ja": "ケルビン",
+            "ko": "켈빈"
+          },
+          "symbol": "K",
+          "handle": "+273.15"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Flow (m³/h)",
+        "vi": "Lưu lượng (m³/h)",
+        "ja": "流量 (立方メートル毎時)",
+        "ko": "유량 (입방 미터 매 시)"
+      },
+      "category": "flow",
+      "description": {
+        "en": "Flow",
+        "vi": "Lưu lượng",
+        "ja": "流量",
+        "ko": "유량"
+      },
+      "base": "m3h",
+      "units": [
+        {
+          "key": "m3h",
+          "name": {
+            "en": "Cubic meter per hour",
+            "vi": "Cubic meter per hour",
+            "ja": "立方メートル毎時",
+            "ko": "시간당 입방 미터"
+          },
+          "symbol": "m³/h",
+          "handle": "*1"
+        },
+        {
+          "key": "m3m",
+          "name": {
+            "en": "Cubic meter per minute",
+            "vi": "Cubic meter per minute",
+            "ja": "立方メートル毎分",
+            "ko": "분당 입방 미터"
+          },
+          "symbol": "m³/min",
+          "handle": "/60"
+        },
+        {
+          "key": "lph",
+          "name": {
+            "en": "Liter per hour",
+            "vi": "Liter per hour",
+            "ja": "リットル毎時",
+            "ko": "시간당 리터"
+          },
+          "symbol": "L/h",
+          "handle": "*1000"
+        },
+        {
+          "key": "lpm",
+          "name": {
+            "en": "Liter per minute",
+            "vi": "Liter per minute",
+            "ja": "リットル毎分",
+            "ko": "분당 리터"
+          },
+          "symbol": "L/min",
+          "handle": "*16.6667"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Volume (m³)",
+        "vi": "Thể tích (m³)",
+        "ja": "体積 (立方メートル)",
+        "ko": "부피 (입방 미터)"
+      },
+      "category": "volume",
+      "description": {
+        "en": "Volume",
+        "vi": "Thể tích",
+        "ja": "体積",
+        "ko": "부피"
+      },
+      "base": "m3",
+      "units": [
+        {
+          "key": "m3",
+          "name": {
+            "en": "Cubic meter",
+            "vi": "Cubic meter",
+            "ja": "立方メートル",
+            "ko": "입방 미터"
+          },
+          "symbol": "m³",
+          "handle": "*1"
+        },
+        {
+          "key": "l",
+          "name": {
+            "en": "Liter",
+            "vi": "Liter",
+            "ja": "リットル",
+            "ko": "리터"
+          },
+          "symbol": "L",
+          "handle": "*1000"
+        },
+        {
+          "key": "ft3",
+          "name": {
+            "en": "Cubic foot",
+            "vi": "Cubic foot",
+            "ja": "立方フィート",
+            "ko": "입방 피트"
+          },
+          "symbol": "ft³",
+          "handle": "*35.3147"
+        },
+        {
+          "key": "gal",
+          "name": {
+            "en": "Gallon",
+            "vi": "Gallon",
+            "ja": "ガロン",
+            "ko": "갤런"
+          },
+          "symbol": "gal",
+          "handle": "*264.172"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Percent (%)",
+        "vi": "Phần trăm (%)",
+        "ja": "パーセント (%)",
+        "ko": "퍼센트 (%)"
+      },
+      "category": "percent",
+      "description": {
+        "en": "Percent",
+        "vi": "Phần trăm",
+        "ja": "パーセント",
+        "ko": "퍼센트"
+      },
+      "base": "per",
+      "units": [
+        {
+          "key": "per",
+          "name": {
+            "en": "Percent",
+            "vi": "Percent",
+            "ja": "パーセント",
+            "ko": "퍼센트"
+          },
+          "symbol": "%",
+          "handle": "*1"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Time (h)",
+        "vi": "Thời gian (h)",
+        "ja": "時間 (時)",
+        "ko": "시간 (시)"
+      },
+      "category": "time",
+      "description": {
+        "en": "Time",
+        "vi": "Thời gian",
+        "ja": "時間",
+        "ko": "시간"
+      },
+      "base": "h",
+      "units": [
+        {
+          "key": "h",
+          "name": {
+            "en": "Hour",
+            "vi": "Hour",
+            "ja": "時間",
+            "ko": "시간"
+          },
+          "symbol": "h",
+          "handle": "*1"
+        },
+        {
+          "key": "min",
+          "name": {
+            "en": "Minute",
+            "vi": "Minute",
+            "ja": "分",
+            "ko": "분"
+          },
+          "symbol": "min",
+          "handle": "*60"
+        },
+        {
+          "key": "sec",
+          "name": {
+            "en": "Second",
+            "vi": "Second",
+            "ja": "秒",
+            "ko": "초"
+          },
+          "symbol": "sec",
+          "handle": "*3600"
+        }
+      ]
+    }
+  ],
+  "energy": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Electricity",
+        "vi": "Điện",
+        "ja": "電気",
+        "ko": "전기"
+      }
+    },
+    {
+      "index": 1,
+      "name": {
+        "en": "Air",
+        "vi": "Không khí",
+        "ja": "空気",
+        "ko": "공기"
+      }
+    },
+    {
+      "index": 2,
+      "name": {
+        "en": "Water",
+        "vi": "Nước",
+        "ja": "水",
+        "ko": "물"
+      }
+    },
+    {
+      "index": 3,
+      "name": {
+        "en": "Gas",
+        "vi": "Khí",
+        "ja": "ガス",
+        "ko": "가스"
+      }
+    }
+  ],
+  "alert": [
+    {
+      "name": {
+        "en": "Warning",
+        "vi": "Cảnh báo",
+        "ja": "警告",
+        "ko": "경고"
+      },
+      "description": {
+        "en": "Warning",
+        "vi": "Cảnh báo",
+        "ja": "警告",
+        "ko": "경고"
+      },
+      "severity": "warning",
+      "status": "active",
+      "category": "alert",
+      "code": "1",
+      "priority": "high",
+      "variant": "filled"
+    },
+    {
+      "name": {
+        "en": "Error",
+        "vi": "Lỗi",
+        "ja": "エラー",
+        "ko": "오류"
+      },
+      "description": {
+        "en": "Error",
+        "vi": "Lỗi",
+        "ja": "エラー",
+        "ko": "오류"
+      },
+      "severity": "error",
+      "status": "inactive",
+      "category": "warning",
+      "code": "2",
+      "priority": "medium",
+      "variant": "outlined"
+    },
+    {
+      "name": {
+        "en": "Info",
+        "vi": "Thông tin",
+        "ja": "情報",
+        "ko": "정보"
+      },
+      "description": {
+        "en": "Info",
+        "vi": "Thông tin",
+        "ja": "情報",
+        "ko": "정보"
+      },
+      "severity": "info",
+      "status": "active",
+      "category": "info",
+      "code": "3",
+      "priority": "low",
+      "variant": "standard"
+    },
+    {
+      "name": {
+        "en": "Success",
+        "vi": "Thành công",
+        "ja": "成功",
+        "ko": "성공"
+      },
+      "description": {
+        "en": "Success",
+        "vi": "Thành công",
+        "ja": "成功",
+        "ko": "성공"
+      },
+      "severity": "success",
+      "status": "inactive",
+      "category": "success",
+      "code": "4",
+      "priority": "high",
+      "variant": "filled"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-06T03:24:16.296Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-06T03:24:16.296Z"
+  },
+  "createdBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  },
+  "updatedBy": {
+    "$oid": "68e33660b2c3d21a8e2bf74e"
+  }
+}]

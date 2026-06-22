@@ -1,0 +1,62 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext", // Quy định output module được sử dụng
+    "moduleResolution": "NodeNext",
+    "target": "ES2023", // Target output cho code
+    "esModuleInterop": true,
+    "strict": true /* → Bật tất cả các quy tắc kiểm tra nghiêm ngặt của TypeScript.*/,
+    "skipLibCheck": true /* Skip type checking all .d.ts files. */,
+    "baseUrl": "./src", // Đường dẫn gốc cho các module được import
+    "outDir": "./dist", // Thư mục đầu ra sau khi biên dịch
+    "rootDir": "./src", // Thư mục chứa mã nguồn TypeScript
+    "paths": {
+      "@/*": ["./*"] // Alias: @ -> src/
+    },
+    "resolveJsonModule": true // Cho phép import file .json
+    //"sourceMap": true
+    // "paths": {
+    //   "@/*": ["/*"],
+    //   "@config/*": ["config/*"],
+    //   "@models/*": ["models/*"],
+    //   "@controllers/*": ["controllers/*"],
+    //   "@routes/*": ["routes/*"],
+    //   "@services/*": ["services/*"],
+    //   "@utils/*": ["utilsnhan/*"],
+    //   "@types/*": ["types/*"],
+    //   "@validations/*": ["validations/*"],
+    //   "@constants/*": ["constants/*"],
+    //   "@helpers/*": ["helpers/*"],
+    //   "@interfaces/*": ["interfaces/*"],
+    //   "@repositories/*": ["repositories/*"],
+    //   "@lib/*": ["lib/*"],
+    //   "@validators/*": ["validators/*"],
+    //   "@middlewares/*": ["middlewares/*"]
+    // },
+    // "paths": {
+    //   "@middleware/*": ["src/middleware/*"], // Định nghĩa alias @middleware trỏ đến thư mục src/middleware
+    //   "@controllers/*": ["src/controllers/*"], // Tương tự cho controllers
+    //   "@models/*": ["src/models/*"]
+    // },
+    //"noImplicitAny": true, //→ Ngăn chặn bất kỳ biến nào có kiểu any không rõ ràng.
+    // "noImplicitThis": true,
+    // "alwaysStrict": true,
+    //"strictNullChecks": true, //→ Yêu cầu phải kiểm tra null và undefined trước khi sử dụng.
+    // "strictFunctionTypes": true,
+    // "strictBindCallApply": true,
+    // "strictPropertyInitialization": true,
+    //"noUnusedLocals": true, // → Báo lỗi nếu có biến khai báo nhưng không sử dụng.
+    //"noUnusedParameters": true, // → Báo lỗi nếu có tham số không sử dụng trong hàm.
+    //"noFallthroughCasesInSwitch": true // → Ngăn chặn lỗi thiếu break trong switch-case.
+    //"typeRoots": ["./node_modules/@types", "./src/types"],
+    //"types": ["node", "express", "cors"]
+    // "exactOptionalPropertyTypes": true, // → Kiểm tra chặt chẽ với các thuộc tính tùy chọn (?).
+    // "forceConsistentCasingInFileNames": true,
+    // "noUncheckedIndexedAccess": true,
+    // "noImplicitReturns": true,
+    // "esModuleInterop": true,
+    // "skipLibCheck": false
+  },
+  "files": ["src/type.d.ts"], // Các file dùng để defined global type cho dự án
+  "include": ["src/**/*", "src/utils/setting.ts"], // Đường dẫn include cho các file cần build
+  "exclude": ["node_modules", "dist", ".next"] // Đường dẫn exclude cho các file không cần build
+}
